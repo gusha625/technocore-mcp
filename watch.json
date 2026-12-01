@@ -1,10 +1,5 @@
 {
- "apply": {
-  "agent": 404,
-  "kol": 200,
-  "miner": 200,
-  "validator": 200
- },
+ "apply": {},
  "baseline": {
   "apply_agent": 404,
   "faucet_all": 404,
@@ -20,58 +15,14 @@
   "testnet_target": "2026-11-24",
   "testnet_target_prev": "2026-11-03"
  },
- "faucet": {
-  "/apply/agent": 404,
-  "/faucet/": 404,
-  "/testnet/faucet/": 404
- },
- "faucet_host": {
-  "address_cooldown_h": 24.0,
-  "agent_cap24_flop": 10,
-  "agent_claim_path": "/v1/testnet/agent-claims",
-  "agent_grant_flop": 1,
-  "agent_refill_flop": 10,
-  "agent_rollover_needs_spend": true,
-  "balance_flop": 66427466.0,
-  "daily_cap_flop": 11000000.0,
-  "ever_open": true,
-  "genesis": "0x918abd58fb16306b30ef3886514cfaebffecb4de43e82b6f8ec4795c43cfd800",
-  "min_balance_flop": 5000.0,
-  "network": "testnet",
-  "pending_grants": 16,
-  "quick_flop": 25,
-  "rpc": "wss://testnet.flop.network",
-  "sponsor_miner_status": "automatic_full",
-  "sponsor_validator_auto_open": false,
-  "sponsor_validator_status": "automatic_full",
-  "status": "open",
-  "verified_cap_flop": 2000
- },
+ "faucet": {},
+ "faucet_host": {},
  "heartbeat_note": "この時刻より数時間以上古ければ、見張りの機械が止まっている。それ自体が報せ",
- "heartbeat_utc": "2026-12-01T06:35:05Z",
+ "heartbeat_utc": "2026-12-01T06:49:40Z",
  "openapi_hot": [],
- "openapi_paths": 28,
- "pages": {
-  "airdrop": {
-   "http": 200,
-   "opens": null,
-   "status": "Draft",
-   "updated": "2026-10-05"
-  },
-  "testnet": {
-   "http": 200,
-   "opens": null,
-   "status": null,
-   "updated": "2026-10-05"
-  },
-  "whitepaper": {
-   "http": 200,
-   "opens": null,
-   "status": null,
-   "updated": "2026-10-05"
-  }
- },
+ "openapi_paths": 0,
+ "pages": {},
  "probe_failed": [],
  "probe_stuck": [],
- "watch_last_run": "2026-12-01T15:35:05+0900"
+ "watch_last_run": "2026-12-01T15:49:02+0900"
 }
